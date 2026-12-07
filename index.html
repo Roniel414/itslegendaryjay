@@ -239,6 +239,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 <script>
 // ===== Easy updates: paste links / file names here =====
 const FORMSPREE_ID = 'xkjbnabn';
+const KIT_FORM_ID = '10295033'; // Team Legendary list on kit.com
 const LINKS = {
   single: 'https://foundation-media.ffm.to/no-strings', // No Strings on every platform
   apple: 'https://music.apple.com/us/album/1863444320', // Can I Vent EP
@@ -280,6 +281,11 @@ document.querySelectorAll('form[data-type]').forEach(f => f.addEventListener('su
   if (f.id === 'bookForm' && !v('email').trim()) { err.textContent = 'Please add your email.'; err.hidden = false; return; }
   const fd = new FormData(f); fd.append('form', f.dataset.type); fd.append('_subject', f.dataset.type + ': ' + v('name').trim());
   b.disabled = true;
+  if (f.id === 'teamForm' && v('email').trim()) {
+    const k = new URLSearchParams({ email_address: v('email').trim(), first_name: v('name').trim().split(' ')[0] });
+    k.append('fields[city]', v('city').trim());
+    fetch('https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions', { method: 'POST', mode: 'no-cors', body: k }).catch(() => {});
+  }
   try {
     const r = await fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
     if (!r.ok) throw 0;
