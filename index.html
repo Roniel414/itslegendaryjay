@@ -86,7 +86,9 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 .credit img{width:52px;height:52px;border-radius:10px}
 [hidden]{display:none!important}
 @media (max-width:760px){
-  .links a:not(.btn){display:none}
+  .links a:not(.btn):not(.dv){display:none}
+  .links{gap:14px}
+  .logo{font-size:20px}
   section{padding:72px 0}
   .fields,.steps{grid-template-columns:1fr}
   #vids{grid-template-columns:1fr!important}
@@ -103,7 +105,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 <nav class="nav" aria-label="Main">
 <a class="logo" href="#top"><img src="crown.png" alt="">LEGENDARY <span>JAY</span></a>
 <div class="links">
-<a href="#music">Music</a><a href="#videos">Videos</a><a href="#vote">Vote</a><a href="#team">Team Legendary</a><a href="#book">Book</a>
+<a href="#music">Music</a><a href="#videos">Videos</a><a href="https://boisterous-vacherin-114f56.netlify.app/?fan=1" target="_blank" rel="noopener" class="dv" style="color:var(--gold);font-weight:700">DAVOTE</a><a href="#team">Team Legendary</a><a href="#book">Book</a>
 <a class="btn" href="#music">Listen</a>
 </div>
 </nav>
@@ -151,7 +153,8 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 <div style="flex:1 1 420px">
 <p class="eyebrow">Powered by DAVOTE™</p>
 <h2>YOU PICK WHAT DROPS NEXT</h2>
-<p class="muted" style="font-size:18px;max-width:560px">Listen to unreleased tracks and vote live. The songs Team Legendary loves most are the ones that drop.</p>
+<p class="muted" style="font-size:18px;max-width:560px">Listen to unreleased tracks and vote live, online or at the show. The songs Team Legendary loves most are the ones that drop.</p>
+<p style="margin:8px 0 0">At a show? Go to <b style="color:var(--gold)">itslegendaryjay.com/vote</b></p>
 <div class="steps"><div><b>01</b>Tap join</div><div><b>02</b>Listen</div><div><b>03</b>Vote like, replay or skip</div></div>
 </div>
 <a class="btn" href="https://boisterous-vacherin-114f56.netlify.app/?fan=1" target="_blank" rel="noopener">Join the listening party</a>
@@ -260,7 +263,7 @@ const VIDEOS = [
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const btns = [['Listen now', LINKS.single], ['Spotify', LINKS.spotify], ['YouTube', LINKS.youtube]].filter(b => b[1]);
-document.getElementById('heroBtns').innerHTML = btns.map((b, i) => `<a class="btn${i ? ' ghost' : ''}" href="${b[1]}" target="_blank" rel="noopener">${b[0]}</a>`).join('') + '<a class="btn ghost" href="#team">Join Team Legendary</a>';
+document.getElementById('heroBtns').innerHTML = btns.map((b, i) => `<a class="btn${i ? ' ghost' : ''}" href="${b[1]}" target="_blank" rel="noopener">${b[0]}</a>`).join('') + '<a class="btn ghost" href="https://boisterous-vacherin-114f56.netlify.app/?fan=1" target="_blank" rel="noopener">Vote live</a><a class="btn ghost" href="#team">Join Team Legendary</a>';
 document.getElementById('tracks').innerHTML = TRACKS.map(t => `<div class="track"><div><b>${esc(t.title)}</b><div class="muted" style="font-size:14px">${esc(t.note)}</div></div><a class="btn ghost" style="min-height:40px" href="${t.url}" target="_blank" rel="noopener">Play</a></div>`).join('');
 document.getElementById('vids').innerHTML = VIDEOS.map(v => `<div><div class="vid">${v.id ? `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(v.title)}" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>` : `<div><div class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#D9B45A"><path d="M8 5v14l11-7z"/></svg></div><b style="font-family:Anton,sans-serif;font-size:22px;font-weight:400">COMING SOON</b></div>`}</div><p style="margin:10px 0 0"><b>${esc(v.title)}</b> <span class="muted">· ${esc(v.kind)}</span></p></div>`).join('');
 document.getElementById('social').innerHTML = Object.entries(SOCIAL).map(([k, u]) => `<a href="${u}" target="_blank" rel="noopener">${k}</a>`).join('<span class="muted">·</span>');
