@@ -205,7 +205,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 <p class="eyebrow">Shows · Features · Press</p>
 <h2 style="font-size:clamp(48px,7vw,88px)">BOOK JAY</h2>
 <p class="muted" style="font-size:18px">Performances, features, collaborations and interviews. Send the details and the team will get back to you.</p>
-<p style="margin-top:24px">Management: <a href="tel:+14146167885">414-616-7885</a><br><a href="mailto:legendaryjaymusic@gmail.com">legendaryjaymusic@gmail.com</a><br><span class="muted">Based in Dallas–Fort Worth, TX</span></p>
+<p style="margin-top:24px">Management: <a href="tel:+14146167885">414-616-7885</a><br><a href="mailto:itslegendaryjay@gmail.com">itslegendaryjay@gmail.com</a><br><span class="muted">Based in Dallas–Fort Worth, TX</span></p>
 </div>
 <form class="card" id="bookForm" data-type="Booking request" novalidate>
 <div class="fields">
@@ -284,7 +284,7 @@ document.querySelectorAll('form[data-type]').forEach(f => f.addEventListener('su
     const r = await fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
     if (!r.ok) throw 0;
     f.reset(); ok.hidden = false;
-  } catch (x) { err.textContent = 'That didn\'t send. Please email legendaryjaymusic@gmail.com.'; err.hidden = false; }
+  } catch (x) { err.textContent = 'That didn\'t send. Please email itslegendaryjay@gmail.com.'; err.hidden = false; }
   b.disabled = false;
 }));
 </script>
