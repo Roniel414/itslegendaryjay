@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legendary Jay | New Single "No Strings" Out Now</title>
+<meta name="description" content="Official home of Legendary Jay. Cinematic R&B and melodic hip-hop out of Milwaukee and Dallas–Fort Worth. Stream the Can I Vent EP, watch the videos, join Team Legendary and book shows.">
+<meta property="og:title" content="Legendary Jay | No Strings, out now">
+<meta property="og:description" content="Stream the new single No Strings and the Can I Vent EP. Join Team Legendary.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:image" content="https://itslegendaryjay.com/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080603;--panel:#141416;--line:#2A2A2E;--gold:#D9B45A;--gold-dk:#B8913A;--text:#F3EFE6;--muted:#A9A398}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6}
+a{color:var(--gold)}
+h1,h2,h3{font-family:'Anton',Impact,sans-serif;font-weight:400;letter-spacing:.02em;margin:0;line-height:1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{margin:0;font-size:13px;letter-spacing:.25em;font-weight:700;color:var(--gold);text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--gold);background:var(--gold);color:#111;cursor:pointer;font:inherit;font-weight:700}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn:hover{filter:brightness(1.08)}
+header{position:fixed;inset:0 0 auto 0;z-index:10;background:rgba(8,6,3,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;max-width:1180px;margin:0 auto}
+.logo img{width:34px;height:auto;vertical-align:middle;margin-right:8px}
+.logo{font-family:'Anton',sans-serif;font-size:24px;letter-spacing:.06em;color:var(--text);text-decoration:none}
+.logo span{color:var(--gold)}
+.links{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}
+.links a{color:var(--text);text-decoration:none}
+.links a:hover{color:var(--gold)}
+.links .btn{color:#111;min-height:42px;padding:0 18px}
+.hero{min-height:100vh;display:flex;align-items:flex-end;padding:120px 0 72px;position:relative;overflow:hidden;background:var(--bg)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,3,.2) 0%,rgba(8,6,3,.6) 55%,#080603 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(72px,14vw,190px);margin:12px 0 8px;color:var(--text)}
+.hero .by{font-size:clamp(20px,2.4vw,28px);margin:0 0 28px;color:var(--muted)}
+.hero .by b{color:var(--gold);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.cover{flex:0 1 420px;max-width:420px;width:100%;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(217,180,90,.3)}
+.cover img{display:block;width:100%}
+.hero-logo{flex:0 1 420px;width:100%;max-width:440px;-webkit-mask-image:radial-gradient(circle,#000 58%,transparent 72%);mask-image:radial-gradient(circle,#000 58%,transparent 72%)}
+.ring{position:absolute;right:-12vw;top:12vh;width:62vw;max-width:780px;aspect-ratio:1;border-radius:50%;border:1px solid rgba(217,180,90,.25);box-shadow:0 0 0 40px rgba(217,180,90,.04),0 0 0 120px rgba(217,180,90,.025)}
+section{padding:96px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:36px}
+.head h2{font-size:clamp(44px,7vw,84px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:30px;margin-bottom:6px}
+.muted{color:var(--muted)}
+.player{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.player iframe{display:block;width:100%;height:450px;border:0}
+.track{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.track:last-child{border-bottom:0}
+.track b{font-size:18px}
+.vid{aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--panel);border:1px solid var(--line);position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vid .play{width:64px;height:64px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;margin:0 auto 14px}
+.vote{background:radial-gradient(circle at 80% 20%,rgba(217,180,90,.18),transparent 55%),var(--panel);border:1px solid var(--line);border-radius:24px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.vote h2{font-size:clamp(40px,6vw,72px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.steps div{border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}
+.steps b{display:block;font-family:'Anton',sans-serif;font-size:26px;color:var(--gold);font-weight:400}
+form{display:flex;flex-direction:column;gap:14px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{font:inherit;background:#0E0E10;color:var(--text);border:1px solid var(--line);border-radius:10px;min-height:48px;padding:0 14px}
+textarea{padding:12px 14px;min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.ok{color:var(--gold);font-weight:700;margin:0}
+.err{color:#FF8A80;font-weight:700;margin:0}
+.perks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.perks li{padding-left:28px;position:relative}
+.perks li::before{content:"";position:absolute;left:0;top:9px;width:14px;height:2px;background:var(--gold)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:20px;background:var(--panel);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;color:var(--muted)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.about p{font-size:18px}
+footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.credit{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--muted);margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:14px}
+.credit img{width:52px;height:52px;border-radius:10px}
+[hidden]{display:none!important}
+@media (max-width:760px){
+  .links a:not(.btn){display:none}
+  section{padding:72px 0}
+  .fields,.steps{grid-template-columns:1fr}
+  .about{grid-template-columns:1fr}
+  .vote{padding:28px}
+  .player iframe{height:420px}
+  .cover{max-width:300px;margin:0 auto}
+  .hero{min-height:auto;padding-top:96px}
+}
+</style>
+</head>
+<body>
+<header>
+<nav class="nav" aria-label="Main">
+<a class="logo" href="#top"><img src="crown.png" alt="">LEGENDARY <span>JAY</span></a>
+<div class="links">
+<a href="#music">Music</a><a href="#videos">Videos</a><a href="#vote">Vote</a><a href="#team">Team Legendary</a><a href="#book">Book</a>
+<a class="btn" href="#music">Listen</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section id="top" class="hero" style="border-top:0">
+<img class="hero-img" id="heroImg" alt="" hidden>
+<div class="wrap" style="display:flex;flex-wrap:wrap-reverse;align-items:flex-end;justify-content:space-between;gap:24px">
+<div style="flex:1 1 520px">
+<p class="eyebrow">New single · Out now</p>
+<h1>NO STRINGS</h1>
+<p class="by"><b>Legendary Jay</b> · cinematic R&amp;B and melodic <span style="white-space:nowrap">hip-hop</span> · 414 to 214</p>
+<div class="row" id="heroBtns"></div>
+</div>
+<a href="https://foundation-media.ffm.to/no-strings" target="_blank" rel="noopener" class="cover"><img src="https://i.ffmcdn.com/v1/ffm-delivery-1/-FYy7fighgmLJrL-LD4L8kZr39aD7lLe/w_1108,h_1108,c_lfill,f_jpg/link/61e7806425000064543e19d2/6aff6aa82a00000e001b75f7_8652510690d5a5244c00919d9476a7fc.jpeg.img" alt="No Strings cover art by Legendary Jay"></a>
+</div>
+</section>
+
+<section id="music">
+<div class="wrap">
+<div class="head"><div><p class="eyebrow">Stream it</p><h2>THE MUSIC</h2></div><p class="muted" style="max-width:420px;margin:0">The <i>Can I Vent</i> EP, plus the new single <i>No Strings</i>. From heartbreak to triumph, press play.</p></div>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:start">
+<div class="player"><iframe title="Can I Vent on Apple Music" allow="autoplay *; encrypted-media *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/us/album/can-i-vent/1863444320" loading="lazy"></iframe></div>
+<div class="card">
+<p class="eyebrow">Featured tracks</p>
+<div id="tracks" style="margin-top:8px"></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="videos">
+<div class="wrap">
+<div class="head"><div><p class="eyebrow">Watch</p><h2>VIDEOS</h2></div><p class="muted" style="max-width:420px;margin:0">Official videos and visualizers by Sylvester Media Group.</p></div>
+<div class="grid" id="vids"></div>
+</div>
+</section>
+
+<section id="vote">
+<div class="wrap">
+<div class="vote">
+<div style="flex:1 1 420px">
+<p class="eyebrow">Powered by DAVOTE™</p>
+<h2>YOU PICK WHAT DROPS NEXT</h2>
+<p class="muted" style="font-size:18px;max-width:560px">Listen to unreleased tracks and vote live. The songs Team Legendary loves most are the ones that drop.</p>
+<div class="steps"><div><b>01</b>Tap join</div><div><b>02</b>Listen</div><div><b>03</b>Vote like, replay or skip</div></div>
+</div>
+<a class="btn" href="https://boisterous-vacherin-114f56.netlify.app/?fan=1" target="_blank" rel="noopener">Join the listening party</a>
+</div>
+</div>
+</section>
+
+<section id="team">
+<div class="wrap">
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:center">
+<div>
+<p class="eyebrow">The fan club</p>
+<h2 style="font-size:clamp(48px,7vw,88px)">TEAM LEGENDARY</h2>
+<p class="muted" style="font-size:18px">Get in before everybody else.</p>
+<ul class="perks"><li>First listen on new music before it drops</li><li>Early access to merch and show tickets</li><li>Invites to private listening parties</li><li>Text updates straight from Jay's team</li></ul>
+</div>
+<form class="card" id="teamForm" data-type="Team Legendary signup" novalidate>
+<div class="fields">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>City<input name="city" placeholder="Milwaukee, Dallas…"></label>
+</div>
+<label>Phone (for text updates)<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Email<input name="email" type="email" autocomplete="email"></label>
+<label style="flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;font-size:13px" class="muted"><input type="checkbox" name="text_consent" value="Yes" style="min-height:auto;width:18px;height:18px;margin-top:3px;accent-color:#D9B45A">OK to text me updates. Msg &amp; data rates may apply. Reply STOP anytime.</label>
+<p class="err" hidden></p><p class="ok" hidden>You're in. Welcome to Team Legendary.</p>
+<button class="btn" type="submit">Join Team Legendary</button>
+</form>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap about">
+<div class="photo" id="aboutPhoto">Photo coming soon</div>
+<div>
+<p class="eyebrow">The story</p>
+<h2 style="font-size:clamp(44px,6vw,72px);margin-bottom:20px">FROM THE 414 TO THE 214</h2>
+<p>Legendary Jay makes cinematic R&amp;B and melodic hip-hop where emotion, storytelling and raw honesty collide. His songs move from heartbreak to triumph and from the trenches to the spotlight, the real-life stories behind his rise.</p>
+<p class="muted">Raised on Milwaukee grit and building in Dallas–Fort Worth, Jay pairs soulful melodies with street-driven poetry. <i>Can I Vent</i> is his most personal project yet.</p>
+</div>
+</div>
+</section>
+
+<section id="book">
+<div class="wrap">
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;align-items:start">
+<div>
+<p class="eyebrow">Shows · Features · Press</p>
+<h2 style="font-size:clamp(48px,7vw,88px)">BOOK JAY</h2>
+<p class="muted" style="font-size:18px">Performances, features, collaborations and interviews. Send the details and the team will get back to you.</p>
+<p style="margin-top:24px">Management: <a href="tel:+14146167885">414-616-7885</a><br><a href="mailto:legendaryjaymusic@gmail.com">legendaryjaymusic@gmail.com</a><br><span class="muted">Based in Dallas–Fort Worth, TX</span></p>
+</div>
+<form class="card" id="bookForm" data-type="Booking request" novalidate>
+<div class="fields">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Company / venue<input name="company" autocomplete="organization"></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Type of request<select name="request_type"><option>Show / performance</option><option>Feature / collaboration</option><option>Press / interview</option><option>Other</option></select></label>
+<label>Event date<input name="event_date" type="date"></label>
+</div>
+<label>City &amp; venue<input name="location"></label>
+<label>Details (budget, set length, audience)<textarea name="details"></textarea></label>
+<p class="err" hidden></p><p class="ok" hidden>Got it. Jay's team will reach out soon.</p>
+<button class="btn" type="submit">Send booking request</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="foot">
+<div><a class="logo" href="#top">LEGENDARY <span>JAY</span></a><p class="muted" style="margin:6px 0 0">Official site</p></div>
+<div id="social" class="row" style="align-items:center"></div>
+</div>
+<a class="credit" href="https://sylvestermedia.help" target="_blank" rel="noopener"><img src="smg-logo.jpg" alt="Sylvester Media Group"><span>Site and videos by <b style="color:var(--text)">Sylvester Media Group</b> · Want a site like this? <span style="color:var(--gold);text-decoration:underline">sylvestermedia.help</span></span></a>
+</div>
+</footer>
+
+<script>
+// ===== Easy updates: paste links / file names here =====
+const FORMSPREE_ID = 'xkjbnabn';
+const LINKS = {
+  single: 'https://foundation-media.ffm.to/no-strings', // No Strings on every platform
+  apple: 'https://music.apple.com/us/album/1863444320', // Can I Vent EP
+  spotify: '',   // Spotify link for Can I Vent
+  youtube: ''    // YouTube channel link
+};
+const SOCIAL = { Instagram: 'https://www.instagram.com/itslegendaryjay', Spotify: 'https://open.spotify.com/album/19Ocdw3v1YYVO7XGKUFwEJ', 'Apple Music': LINKS.apple };
+const HERO_PHOTO = 'jay.jpg';
+const ABOUT_PHOTO = 'jay.jpg';
+const TRACKS = [
+  { title: 'NO STRINGS', note: 'New single · all platforms', url: 'https://foundation-media.ffm.to/no-strings' },
+  { title: "WE'LL SEE", note: 'Track 6 · Can I Vent', url: 'https://music.apple.com/us/album/well-see/1863444320?i=1863444417' },
+  { title: 'ALL FOURS', note: 'feat. Ashauria', url: 'https://music.apple.com/us/search?term=legendary%20jay%20all%20fours' },
+  { title: 'Echoes of a Legend', note: 'Album · Spotify', url: 'https://open.spotify.com/album/19Ocdw3v1YYVO7XGKUFwEJ' }
+];
+// YouTube video IDs (the part after v= in the link). Empty id shows "coming soon".
+const VIDEOS = [
+  { title: 'NO STRINGS', kind: 'Official video', id: '' },
+  { title: "WE'LL SEE", kind: 'Official video', id: '' },
+  { title: 'ALL FOURS', kind: 'Visualizer', id: '' }
+  ];
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const btns = [['Listen now', LINKS.single], ['YouTube', LINKS.youtube]].filter(b => b[1]);
+document.getElementById('heroBtns').innerHTML = btns.map((b, i) => `<a class="btn${i ? ' ghost' : ''}" href="${b[1]}" target="_blank" rel="noopener">${b[0]}</a>`).join('') + '<a class="btn ghost" href="#team">Join Team Legendary</a>';
+document.getElementById('tracks').innerHTML = TRACKS.map(t => `<div class="track"><div><b>${esc(t.title)}</b><div class="muted" style="font-size:14px">${esc(t.note)}</div></div><a class="btn ghost" style="min-height:40px" href="${t.url}" target="_blank" rel="noopener">Play</a></div>`).join('');
+document.getElementById('vids').innerHTML = VIDEOS.map(v => `<div><div class="vid">${v.id ? `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(v.title)}" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>` : `<div><div class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#D9B45A"><path d="M8 5v14l11-7z"/></svg></div><b style="font-family:Anton,sans-serif;font-size:22px;font-weight:400">COMING SOON</b></div>`}</div><p style="margin:10px 0 0"><b>${esc(v.title)}</b> <span class="muted">· ${esc(v.kind)}</span></p></div>`).join('');
+document.getElementById('social').innerHTML = Object.entries(SOCIAL).map(([k, u]) => `<a href="${u}" target="_blank" rel="noopener">${k}</a>`).join('<span class="muted">·</span>');
+if (HERO_PHOTO) { const h = document.getElementById('heroImg'); h.src = HERO_PHOTO; h.hidden = false; }
+if (ABOUT_PHOTO) document.getElementById('aboutPhoto').innerHTML = `<img src="${ABOUT_PHOTO}" alt="Legendary Jay">`;
+
+document.querySelectorAll('form[data-type]').forEach(f => f.addEventListener('submit', async e => {
+  e.preventDefault();
+  const err = f.querySelector('.err'), ok = f.querySelector('.ok'), b = f.querySelector('button');
+  err.hidden = true; ok.hidden = true;
+  const v = n => (f.elements.namedItem(n) || {}).value || '';
+  if (!v('name').trim()) { err.textContent = 'Please add your name.'; err.hidden = false; return; }
+  if (f.id === 'teamForm' && !v('phone').trim() && !v('email').trim()) { err.textContent = 'Add a phone number or email so we can reach you.'; err.hidden = false; return; }
+  if (f.id === 'bookForm' && !v('email').trim()) { err.textContent = 'Please add your email.'; err.hidden = false; return; }
+  const fd = new FormData(f); fd.append('form', f.dataset.type); fd.append('_subject', f.dataset.type + ': ' + v('name').trim());
+  b.disabled = true;
+  try {
+    const r = await fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
+    if (!r.ok) throw 0;
+    f.reset(); ok.hidden = false;
+  } catch (x) { err.textContent = 'That didn\'t send. Please email legendaryjaymusic@gmail.com.'; err.hidden = false; }
+  b.disabled = false;
+}));
+</script>
+</body>
+</html>
