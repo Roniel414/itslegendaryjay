@@ -130,6 +130,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 <div class="card">
 <p class="eyebrow">Featured tracks</p>
 <div id="tracks" style="margin-top:8px"></div>
+<iframe title="Legendary Jay on Spotify" style="border-radius:12px;margin-top:16px;width:100%;height:352px;border:0" src="https://open.spotify.com/embed/artist/5ck31u3MEMDauA4DWtmzJ6?theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 </div>
 </div>
 </div>
@@ -236,12 +237,12 @@ const FORMSPREE_ID = 'xkjbnabn';
 const LINKS = {
   single: 'https://foundation-media.ffm.to/no-strings', // No Strings on every platform
   apple: 'https://music.apple.com/us/album/1863444320', // Can I Vent EP
-  spotify: '',   // Spotify link for Can I Vent
+  spotify: 'https://open.spotify.com/artist/5ck31u3MEMDauA4DWtmzJ6',   // Jay's Spotify artist page
   youtube: ''    // YouTube channel link
 };
-const SOCIAL = { Instagram: 'https://www.instagram.com/itslegendaryjay', 'Apple Music': LINKS.apple };
+const SOCIAL = { Instagram: 'https://www.instagram.com/itslegendaryjay', Spotify: LINKS.spotify, 'Apple Music': LINKS.apple };
 const HERO_PHOTO = 'jay.jpg';
-const ABOUT_PHOTO = 'jay.jpg';
+const ABOUT_PHOTO = 'jay2.jpg';
 const TRACKS = [
   { title: 'NO STRINGS', note: 'New single · all platforms', url: 'https://foundation-media.ffm.to/no-strings' },
   { title: "WE'LL SEE", note: 'Track 6 · Can I Vent', url: 'https://music.apple.com/us/album/well-see/1863444320?i=1863444417' },
@@ -255,7 +256,7 @@ const VIDEOS = [
   ];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const btns = [['Listen now', LINKS.single], ['YouTube', LINKS.youtube]].filter(b => b[1]);
+const btns = [['Listen now', LINKS.single], ['Spotify', LINKS.spotify], ['YouTube', LINKS.youtube]].filter(b => b[1]);
 document.getElementById('heroBtns').innerHTML = btns.map((b, i) => `<a class="btn${i ? ' ghost' : ''}" href="${b[1]}" target="_blank" rel="noopener">${b[0]}</a>`).join('') + '<a class="btn ghost" href="#team">Join Team Legendary</a>';
 document.getElementById('tracks').innerHTML = TRACKS.map(t => `<div class="track"><div><b>${esc(t.title)}</b><div class="muted" style="font-size:14px">${esc(t.note)}</div></div><a class="btn ghost" style="min-height:40px" href="${t.url}" target="_blank" rel="noopener">Play</a></div>`).join('');
 document.getElementById('vids').innerHTML = VIDEOS.map(v => `<div><div class="vid">${v.id ? `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}" title="${esc(v.title)}" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>` : `<div><div class="play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#D9B45A"><path d="M8 5v14l11-7z"/></svg></div><b style="font-family:Anton,sans-serif;font-size:22px;font-weight:400">COMING SOON</b></div>`}</div><p style="margin:10px 0 0"><b>${esc(v.title)}</b> <span class="muted">· ${esc(v.kind)}</span></p></div>`).join('');
