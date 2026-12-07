@@ -89,6 +89,7 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
   .links a:not(.btn){display:none}
   section{padding:72px 0}
   .fields,.steps{grid-template-columns:1fr}
+  #vids{grid-template-columns:1fr!important}
   .about{grid-template-columns:1fr}
   .vote{padding:28px}
   .player iframe{height:420px}
@@ -138,8 +139,9 @@ footer{border-top:1px solid var(--line);padding:48px 0 32px;font-size:15px}
 
 <section id="videos">
 <div class="wrap">
-<div class="head"><div><p class="eyebrow">Watch</p><h2>VIDEOS</h2></div><p class="muted" style="max-width:420px;margin:0">Official videos and visualizers by Sylvester Media Group.</p></div>
-<div class="grid" id="vids"></div>
+<div class="head"><div><p class="eyebrow">Watch</p><h2>VIDEOS</h2></div><p class="muted" style="max-width:420px;margin:0">The new EP visualizer, plus the fan favorites.</p></div>
+<div class="grid" id="vids" style="grid-template-columns:repeat(auto-fit,minmax(420px,1fr))"></div>
+<p style="margin-top:28px"><a class="btn ghost" href="https://www.youtube.com/@itslegendaryjay" target="_blank" rel="noopener">More on YouTube</a></p>
 </div>
 </section>
 
@@ -238,9 +240,9 @@ const LINKS = {
   single: 'https://foundation-media.ffm.to/no-strings', // No Strings on every platform
   apple: 'https://music.apple.com/us/album/1863444320', // Can I Vent EP
   spotify: 'https://open.spotify.com/artist/5ck31u3MEMDauA4DWtmzJ6',   // Jay's Spotify artist page
-  youtube: ''    // YouTube channel link
+  youtube: 'https://www.youtube.com/@itslegendaryjay'
 };
-const SOCIAL = { Instagram: 'https://www.instagram.com/itslegendaryjay', Spotify: LINKS.spotify, 'Apple Music': LINKS.apple };
+const SOCIAL = { Instagram: 'https://www.instagram.com/itslegendaryjay', Spotify: LINKS.spotify, YouTube: LINKS.youtube, 'Apple Music': LINKS.apple };
 const HERO_PHOTO = 'jay.jpg';
 const ABOUT_PHOTO = 'jay2.jpg';
 const TRACKS = [
@@ -250,10 +252,11 @@ const TRACKS = [
 ];
 // YouTube video IDs (the part after v= in the link). Empty id shows "coming soon".
 const VIDEOS = [
-  { title: 'NO STRINGS', kind: 'Official video', id: '' },
-  { title: "WE'LL SEE", kind: 'Official video', id: '' },
-  { title: 'ALL FOURS', kind: 'Visualizer', id: '' }
-  ];
+  { title: 'Can I Vent', kind: 'Full EP visualizer · by Sylvester Media Group', id: 'pFVQL7HW1Pw' },
+  { title: 'Reach The Sky', kind: 'Official video · most watched', id: 'KS_z_rvlTuI' },
+  { title: 'More To Life', kind: 'Official video', id: 'Rc8WpjoNRU4' },
+  { title: 'Through The Night', kind: 'Official video', id: 'gZw5zLZaE2U' }
+];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const btns = [['Listen now', LINKS.single], ['Spotify', LINKS.spotify], ['YouTube', LINKS.youtube]].filter(b => b[1]);
